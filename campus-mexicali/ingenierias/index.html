@@ -6,11 +6,11 @@
 <link rel="icon" type="image/png" href="../../assets/LOGO_UNI_CIES_1.png">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ingenierías en Mexicali con RVOE | Universidad CIES</title>
-<meta name="description" content="Ingenierías con RVOE SEP en el Campus Mexicali de Universidad CIES. Inicia la Ingeniería en Inteligencia Artificial; más ingenierías muy pronto. Informes por WhatsApp.">
+<meta name="description" content="Ingenierías con RVOE en el Campus Mexicali de Universidad CIES: Inteligencia Artificial e Ingeniería Industrial en modalidad mixta los sábados. Informes por WhatsApp.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://www.universidadcies.mx/campus-mexicali/ingenierias/">
 <meta property="og:title" content="Ingenierías en Mexicali con RVOE | Universidad CIES">
-<meta property="og:description" content="Ingenierías con RVOE en el Campus Mexicali de Universidad CIES. Inicia la Ingeniería en Inteligencia Artificial.">
+<meta property="og:description" content="Ingenierías con RVOE en el Campus Mexicali de Universidad CIES: Inteligencia Artificial e Ingeniería Industrial.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_MX">
 <style>
@@ -188,6 +188,7 @@ window.CIES_NAV = {
   "campus-mexicali": "../../campus-mexicali/index.html",
   "cm-ingenierias": "../../campus-mexicali/ingenierias/index.html",
   "cm-ing-ia": "../../campus-mexicali/ingenierias/inteligencia-artificial/index.html",
+  "cm-ing-industrial": "../../campus-mexicali/ingenierias/industrial/index.html",
   "cm-licenciaturas": "../../campus-mexicali/licenciaturas/index.html",
   "cm-maestrias": "../../campus-mexicali/maestrias/index.html",
   "cm-preparatoria": "../../campus-mexicali/preparatoria/index.html"
@@ -204,7 +205,8 @@ window.CIES_NAV = {
 <script type="text/babel">
 const navigate = (key) => { const h = window.CIES_NAV[key]; if (h) window.location.href = h; };
 const IA_URL = '/campus-mexicali/ingenierias/inteligencia-artificial/';
-const WA = 'https://wa.me/526644901395?text=' + encodeURIComponent('Hola, me interesa la Ingeniería en IA de Mexicali. ¿Me pueden dar más información?');
+const IND_URL = '/campus-mexicali/ingenierias/industrial/';
+const WA = 'https://wa.me/526644901395?text=' + encodeURIComponent('Hola, me interesan las ingenierías del Campus Mexicali. ¿Me pueden dar más información?');
 const S = {
   hero: { background:'#0F1E4A', padding:'56px 0 44px' },
   heroInner: { maxWidth:1100, margin:'0 auto', padding:'0 24px' },
@@ -219,6 +221,7 @@ const S = {
   bodyInner: { maxWidth:1100, margin:'0 auto', padding:'0 24px' },
   grid: { display:'grid', gridTemplateColumns:'repeat(auto-fill,minmax(260px,1fr))', gap:18, marginBottom:36 },
   single: { maxWidth:460, margin:'0 auto 36px' },
+  duo: { display:'grid', gridTemplateColumns:'repeat(auto-fit,minmax(280px,1fr))', gap:18, maxWidth:940, margin:'0 auto 36px' },
   cardOn: { display:'block', background:'#fff', borderRadius:10, padding:'26px 22px', boxShadow:'0 4px 20px rgba(15,30,74,0.10)', border:'1px solid #E3E8F5', textDecoration:'none', transition:'transform 0.2s, box-shadow 0.2s' },
   rvoe: { display:'inline-block', fontFamily:"'Figtree',sans-serif", fontSize:11, fontWeight:800, color:'#C23535', letterSpacing:'0.03em', marginBottom:10 },
   cardTitle: { fontFamily:"'Varsity Impact',serif", fontSize:21, fontWeight:800, color:'#0F1E4A', textTransform:'uppercase', lineHeight:1.1, marginBottom:8 },
@@ -246,16 +249,22 @@ const Ingenierias = () => (
         </div>
         <div style={S.eyebrow}>Campus Mexicali</div>
         <h1 style={S.h1}>Ingenierías en Mexicali</h1>
-        <p style={S.sub}>Ingenierías con RVOE oficial en el Campus Mexicali de Universidad CIES. Iniciamos con la Ingeniería en Inteligencia Artificial y ampliaremos nuestra oferta muy pronto.</p>
+        <p style={S.sub}>Ingenierías con RVOE oficial en el Campus Mexicali de Universidad CIES. Estudia Ingeniería en Inteligencia Artificial o Ingeniería Industrial, esta última en modalidad mixta con clases los sábados.</p>
       </div>
     </section>
     <section style={S.body}>
       <div style={S.bodyInner}>
-        <div style={S.single}>
+        <div style={S.duo}>
           <a href={IA_URL} style={S.cardOn}>
             <div style={S.rvoe}>RVOE-BC-L025-M1/26</div>
             <div style={S.cardTitle}>Ingeniería en Inteligencia Artificial</div>
             <div style={S.cardDesc}>Machine learning, visión artificial, redes neuronales, robótica e IoT. 9 cuatrimestres, modalidad presencial en Mexicali.</div>
+            <div style={S.cardCta}>Ver plan de estudios →</div>
+          </a>
+          <a href={IND_URL} style={S.cardOn}>
+            <div style={S.rvoe}>RVOE-BC-L034-M1/26</div>
+            <div style={S.cardTitle}>Ingeniería Industrial</div>
+            <div style={S.cardDesc}>Procesos, calidad, control estadístico, gestión de la producción y automatización. 9 cuatrimestres, modalidad mixta los sábados de 8:00 a 19:00.</div>
             <div style={S.cardCta}>Ver plan de estudios →</div>
           </a>
         </div>
