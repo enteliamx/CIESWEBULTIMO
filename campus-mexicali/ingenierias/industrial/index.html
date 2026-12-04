@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link rel="preload" href="../../../fonts/Figtree-Bold.ttf" as="font" type="font/truetype" crossorigin="anonymous">
+<link rel="icon" type="image/png" href="../../../assets/LOGO_UNI_CIES_1.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ingeniería Industrial en Mexicali, sábados | Universidad CIES</title>
+<meta name="description" content="Estudia Ingeniería Industrial en Mexicali en Universidad CIES: modalidad mixta los sábados de 8:00 a 19:00, 9 cuatrimestres y RVOE BC-L034-M1/26. Informes por WhatsApp.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://www.universidadcies.mx/campus-mexicali/ingenierias/industrial/">
+<meta property="og:title" content="Ingeniería Industrial en Mexicali | Universidad CIES">
+<meta property="og:description" content="Ingeniería Industrial en el Campus Mexicali de Universidad CIES. Modalidad mixta con clases los sábados, plan de 9 cuatrimestres y RVOE oficial.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:url" content="https://www.universidadcies.mx/campus-mexicali/ingenierias/industrial/">
+<meta property="og:site_name" content="Universidad CIES">
+<meta property="og:image" content="https://www.universidadcies.mx/assets/LOGO_CIES_HORIZONTAL_OFICIAL.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ingeniería Industrial en Mexicali | Universidad CIES">
+<meta name="twitter:description" content="Ingeniería Industrial en el Campus Mexicali de Universidad CIES. Modalidad mixta con clases los sábados, plan de 9 cuatrimestres y RVOE oficial.">
+<meta name="twitter:image" content="https://www.universidadcies.mx/assets/LOGO_CIES_HORIZONTAL_OFICIAL.png">
+<style>
+@font-face { font-family:'Varsity Impact'; src:url('../../../fonts/Varsity-Impact-Bold.otf') format('opentype'); font-weight:700; }
+@font-face { font-family:'Varsity Impact'; src:url('../../../fonts/Varsity-Impact-Extrabold.otf') format('opentype'); font-weight:800; }
+@font-face { font-family:'Varsity Impact'; src:url('../../../fonts/Varsity-Impact-Regular.otf') format('opentype'); font-weight:400; }
+@font-face { font-family:'Figtree'; src:url('../../../fonts/Figtree-Regular.ttf') format('truetype'); font-weight:400; }
+@font-face { font-family:'Figtree'; src:url('../../../fonts/Figtree-Medium.ttf') format('truetype'); font-weight:500; }
+@font-face { font-family:'Figtree'; src:url('../../../fonts/Figtree-SemiBold.ttf') format('truetype'); font-weight:600; }
+@font-face { font-family:'Figtree'; src:url('../../../fonts/Figtree-Bold.ttf') format('truetype'); font-weight:700; }
+@font-face { font-family:'Figtree'; src:url('../../../fonts/Figtree-ExtraBold.ttf') format('truetype'); font-weight:800; }
+
+*,*::before,*::after { box-sizing:border-box; margin:0; padding:0; }
+html { scroll-behavior:smooth; }
+body { font-family:'Figtree',system-ui,sans-serif; background:#fff; color:#1A1A1A; -webkit-font-smoothing:antialiased; overflow-x:hidden; }
+#root { overflow-x: hidden; }
+
+/* Beca banner slide-up animation */
+@keyframes slideUp { from { opacity:0; transform:translateX(-50%) translateY(20px); } to { opacity:1; transform:translateX(-50%) translateY(0); } }
+
+/* Hide stat dividers when bar wraps on mobile */
+@media (max-width: 680px) {
+  .stat-div { display: none !important; }
+  .stats-bar .stat-item { border-bottom: 1px solid #F0F0F0; padding: 18px 16px !important; }
+}
+
+/* ── Mobile program page fixes ─────── */
+@media (max-width: 680px) {
+  .pp-header-inner { padding: 0 16px !important; }
+  .pp-meta-row { gap: 6px 12px !important; }
+  .pp-meta-item { font-size: 12px !important; }
+  .pp-body { padding: 16px 0 48px !important; }
+  .pp-body-inner { padding: 0 12px !important; }
+  .pp-section { padding: 20px 16px !important; }
+  .pp-plan-grid { grid-template-columns: 1fr !important; }
+  .pp-egreso-grid, .pp-campo-grid, .pp-razones-grid, .pp-imp-grid { grid-template-columns: 1fr !important; }
+  .pp-cta-banner { flex-direction: column !important; text-align: center !important; }
+}
+
+/* ── Responsive nav ─── */
+@media (max-width: 900px) {
+  .nav-desktop { display:none !important; }
+  .nav-burger { display:flex !important; }
+  .nav-cta-desktop { display:none !important; }
+}
+
+/* ── Tablet (≤ 900px) ───────────────── */
+@media (max-width: 900px) {
+  .program-body-inner, .pg-body-inner { grid-template-columns: 1fr !important; }
+  .program-body-inner aside, .pg-body-inner aside { display: none; }
+  .niveles-grid { grid-template-columns: 1fr !important; }
+  .model-grid   { grid-template-columns: 1fr !important; }
+  .testim-grid  { grid-template-columns: 1fr !important; }
+  .map-grid     { grid-template-columns: 1fr !important; }
+  .map-grid > div:first-child { height: 260px !important; }
+  .footer-grid  { grid-template-columns: 1fr 1fr !important; gap: 32px !important; }
+  .step-grid    { grid-template-columns: 1fr 1fr !important; }
+  .form-grid    { grid-template-columns: 1fr !important; }
+}
+
+/* ── Mobile (≤ 680px) ───────────────── */
+@media (max-width: 680px) {
+  /* Hero */
+  .hero-inner { padding: 56px 20px 48px !important; }
+
+  /* Grids → stack */
+  .stats-bar    { flex-wrap: wrap !important; justify-content: center !important; }
+  .stats-bar > * { flex: 1 1 40% !important; min-width: 120px !important; }
+  .programs-grid  { grid-template-columns: 1fr !important; }
+  .niveles-grid   { grid-template-columns: 1fr !important; }
+  .model-grid     { grid-template-columns: 1fr !important; }
+  .pilares-grid   { grid-template-columns: 1fr !important; }
+  .testim-grid    { grid-template-columns: 1fr !important; }
+  .footer-grid    { grid-template-columns: 1fr !important; gap: 28px !important; }
+  .mvs-grid       { grid-template-columns: 1fr !important; }
+  .num-grid       { grid-template-columns: repeat(3,1fr) !important; }
+  .step-grid      { grid-template-columns: 1fr !important; }
+  .form-grid      { grid-template-columns: 1fr !important; }
+  .listing-grid   { grid-template-columns: 1fr !important; }
+  .maestrias-grid { grid-template-columns: 1fr !important; }
+  .prep-grid      { grid-template-columns: 1fr !important; }
+  .req-grid       { grid-template-columns: 1fr !important; }
+  .map-grid       { grid-template-columns: 1fr !important; }
+  .map-grid > div:first-child { height: 220px !important; }
+
+  /* Strip CTA */
+  .strip-inner { flex-direction: column !important; text-align: center !important; align-items: center !important; }
+
+  /* Section padding */
+  section { padding-left: 0 !important; padding-right: 0 !important; }
+}
+
+/* ── Small mobile (≤ 420px) ─────────── */
+@media (max-width: 420px) {
+  .num-grid { grid-template-columns: repeat(2,1fr) !important; }
+  .stats-bar > * { flex: 1 1 45% !important; padding: 16px 12px !important; }
+}
+
+/* Force inner containers to respect viewport */
+.page-enter > * { max-width: 100vw; overflow-x: hidden; }
+img { max-width: 100%; height: auto; }
+
+/* ── Page entrance animations ───────── */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeInLeft {
+  from { opacity: 0; transform: translateX(-20px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+@keyframes fadeInScale {
+  from { opacity: 0; transform: scale(0.97); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+.anim-hero-title {
+  animation: fadeInUp 0.7s cubic-bezier(0.22,1,0.36,1) both;
+}
+.anim-hero-sub {
+  animation: fadeInUp 0.7s cubic-bezier(0.22,1,0.36,1) 0.15s both;
+}
+.anim-hero-actions {
+  animation: fadeInUp 0.6s cubic-bezier(0.22,1,0.36,1) 0.28s both;
+}
+.anim-hero-badge {
+  animation: fadeInLeft 0.5s cubic-bezier(0.22,1,0.36,1) both;
+}
+.anim-section-title {
+  animation: fadeInUp 0.65s cubic-bezier(0.22,1,0.36,1) both;
+}
+.anim-page-title {
+  animation: fadeInUp 0.7s cubic-bezier(0.22,1,0.36,1) 0.1s both;
+}
+.anim-page-sub {
+  animation: fadeInUp 0.6s cubic-bezier(0.22,1,0.36,1) 0.22s both;
+}
+.anim-fade {
+  animation: fadeInScale 0.6s cubic-bezier(0.22,1,0.36,1) both;
+}
+
+/* Smooth page transitions */
+.page-enter { animation: fadeIn 0.25s ease; }
+@keyframes fadeIn { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:translateY(0); } }
+
+/* Scrollbar */
+::-webkit-scrollbar { width:6px; }
+::-webkit-scrollbar-track { background:#F5F5F5; }
+::-webkit-scrollbar-thumb { background:#C8C8C8; border-radius:3px; }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.universidadcies.mx/campus-mexicali/ingenierias/industrial/#webpage","url":"https://www.universidadcies.mx/campus-mexicali/ingenierias/industrial/","name":"Ingeniería Industrial en Mexicali, sábados | Universidad CIES","description":"Estudia Ingeniería Industrial en Mexicali en Universidad CIES: modalidad mixta los sábados de 8:00 a 19:00, 9 cuatrimestres y RVOE BC-L034-M1/26. Informes por WhatsApp.","inLanguage":"es-MX","isPartOf":{"@id":"https://www.universidadcies.mx/#website"},"about":{"@id":"https://www.universidadcies.mx/campus-mexicali/ingenierias/industrial/#course"},"breadcrumb":{"@id":"https://www.universidadcies.mx/campus-mexicali/ingenierias/industrial/#breadcrumb"}},{"@type":"Course","@id":"https://www.universidadcies.mx/campus-mexicali/ingenierias/industrial/#course","name":"Ingeniería Industrial, Universidad CIES Campus Mexicali","description":"Ingeniería Industrial de 9 cuatrimestres en modalidad mixta, con clases los sábados de 8:00 a 19:00 horas en el Campus Mexicali de Universidad CIES.","courseCode":"RVOE-BC-L034-M1/26","educationalCredentialAwarded":"Título de Ingeniero Industrial","inLanguage":"es-MX","provider":{"@id":"https://www.universidadcies.mx/campus-mexicali/#campus"},"hasCourseInstance":{"@type":"CourseInstance","courseMode":"Blended","courseSchedule":{"@type":"Schedule","byDay":"https://schema.org/Saturday","startTime":"08:00","endTime":"19:00","repeatFrequency":"P1W"},"location":{"@type":"Place","name":"Universidad CIES Campus Mexicali","address":{"@type":"PostalAddress","streetAddress":"Calle Roberto Montenegro 26","postalCode":"21379","addressLocality":"Mexicali","addressRegion":"Baja California","addressCountry":"MX"}}}},{"@type":"BreadcrumbList","@id":"https://www.universidadcies.mx/campus-mexicali/ingenierias/industrial/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.universidadcies.mx/"},{"@type":"ListItem","position":2,"name":"Campus Mexicali","item":"https://www.universidadcies.mx/campus-mexicali/"},{"@type":"ListItem","position":3,"name":"Ingenierías","item":"https://www.universidadcies.mx/campus-mexicali/ingenierias/"},{"@type":"ListItem","position":4,"name":"Ingeniería Industrial","item":"https://www.universidadcies.mx/campus-mexicali/ingenierias/industrial/"}]},{"@type":"FAQPage","@id":"https://www.universidadcies.mx/campus-mexicali/ingenierias/industrial/#faq","mainEntity":[{"@type":"Question","name":"¿Universidad CIES ofrece Ingeniería Industrial en Mexicali?","acceptedAnswer":{"@type":"Answer","text":"Sí. Universidad CIES imparte la Ingeniería Industrial en su Campus Mexicali, ubicado en Calle Roberto Montenegro 26, C.P. 21379, Mexicali, Baja California. El programa cuenta con RVOE-BC-L034-M1/26."}},{"@type":"Question","name":"¿Qué horario y modalidad tiene la Ingeniería Industrial de CIES en Mexicali?","acceptedAnswer":{"@type":"Answer","text":"La Ingeniería Industrial de Universidad CIES en Mexicali es de modalidad mixta, con clases los sábados de 8:00 a 19:00 horas. Este horario permite estudiar la carrera sin dejar de trabajar entre semana."}},{"@type":"Question","name":"¿Cuánto dura la Ingeniería Industrial en CIES Mexicali?","acceptedAnswer":{"@type":"Answer","text":"La Ingeniería Industrial de Universidad CIES en Mexicali dura 9 cuatrimestres. El plan de estudios es el mismo que se imparte en el Campus Tijuana e incluye control estadístico de procesos, gestión de la producción, robótica e inteligencia artificial."}},{"@type":"Question","name":"¿La Ingeniería Industrial de CIES Mexicali tiene validez oficial?","acceptedAnswer":{"@type":"Answer","text":"Sí. La Ingeniería Industrial que Universidad CIES imparte en el Campus Mexicali tiene Reconocimiento de Validez Oficial de Estudios con clave RVOE-BC-L034-M1/26, emitido por la Secretaría de Educación de Baja California en noviembre de 2026."}},{"@type":"Question","name":"¿Cómo pido informes de la Ingeniería Industrial en Mexicali?","acceptedAnswer":{"@type":"Answer","text":"Puedes pedir informes de la Ingeniería Industrial del Campus Mexicali de Universidad CIES por WhatsApp al 664 490 1395, por teléfono al (686) 844-7575 o al correo contacto@universidadcies.mx."}}]}]}</script>
+</head>
+<body>
+<div id="root"></div>
+<script>
+window.CIES_BASE = '../../..';
+window.CIES_NAV = {
+  "home": "../../../index.html",
+  "nosotros": "../../../universidad-cies-tijuana/index.html",
+  "licenciaturas": "../../../licenciaturas-tijuana-baja-california/index.html",
+  "lic-derecho": "../../../licenciatura-en-derecho-tijuana/index.html",
+  "lic-comercio": "../../../licenciatura-comercio-exterior-aduanas-tijuana/index.html",
+  "lic-administracion": "../../../licenciatura-administracion-empresas-tijuana/index.html",
+  "lic-educacion": "../../../licenciatura-ciencias-educacion-tijuana/index.html",
+  "ingenierias": "../../../ingenierias-tijuana-baja-california/index.html",
+  "ing-robotica": "../../../ingenieria-robotica-ia-tijuana/index.html",
+  "ing-ia": "../../../ingenieria-inteligencia-artificial-tijuana/index.html",
+  "ing-mecatronica": "../../../ingenieria-mecatronica-tijuana/index.html",
+  "ing-industrial": "../../../ingenieria-industrial-tijuana/index.html",
+  "maestrias": "../../../maestrias-ejecutivas-tijuana/index.html",
+  "mba": "../../../mba-ejecutivo-tijuana/index.html",
+  "mie": "../../../maestria-innovacion-educativa-tijuana/index.html",
+  "preparatoria": "../../../preparatoria-tijuana-certificado-sep/index.html",
+  "admisiones": "../../../admisiones-universidad-tijuana/index.html",
+  "campus-mexicali": "../../../campus-mexicali/index.html",
+  "cm-ingenierias": "../../../campus-mexicali/ingenierias/index.html",
+  "cm-ing-ia": "../../../campus-mexicali/ingenierias/inteligencia-artificial/index.html",
+  "cm-ing-industrial": "../../../campus-mexicali/ingenierias/industrial/index.html",
+  "cm-licenciaturas": "../../../campus-mexicali/licenciaturas/index.html",
+  "cm-maestrias": "../../../campus-mexicali/maestrias/index.html",
+  "cm-preparatoria": "../../../campus-mexicali/preparatoria/index.html"
+};
+</script>
+
+<script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+
+<script type="text/babel" src="../../../components/Nav.jsx"></script>
+<script type="text/babel" src="../../../components/SiteFooter.jsx"></script>
+<script type="text/babel" src="../../../components/Shared.jsx"></script>
+<script type="text/babel" src="../../../pages/ProgramPage.jsx"></script>
+<script type="text/babel">
+const navigate = (key) => {
+  const h = window.CIES_NAV[key];
+  if (h) window.location.href = h;
+};
+const MEXICALI_INDUSTRIAL = {
+  title: 'Ingeniería Industrial',
+  clave: 'RVOE-BC-L034-M1/26',
+  categoryLabel: 'Ingenierías', categoryPage: 'cm-ingenierias',
+  waText: 'Hola, estoy interesado en la Ingeniería Industrial sabatina de Mexicali. ¿Me pueden dar más información?',
+  campus: { locality:'Mexicali', region:'Baja California', nameSuffix:'Campus Mexicali', phone:'(686) 844-7575', address:'Calle Roberto Montenegro 26, C.P. 21379, Mexicali B.C.', streetAddress:'Calle Roberto Montenegro 26', postalCode:'21379' },
+  subtitle: 'Optimiza procesos productivos, reduce costos y mejora la eficiencia en manufactura, logística y servicios. Modalidad mixta con clases los sábados, pensada para estudiar sin dejar de trabajar en la industria de Mexicali.',
+  meta: [
+    { label: 'Duración', value: '9 cuatrimestres', icon: '🗓' },
+    { label: 'Modalidad', value: 'Mixta', icon: '🏫' },
+    { label: 'Horario', value: 'Sábados 8:00 a 19:00', icon: '🕗' },
+    { label: 'Campus', value: 'Mexicali, B.C.', icon: '📍' },
+    { label: 'RVOE', value: 'BC-L034-M1/26', icon: '✅' },
+  ],
+  importancia: {
+    desc: 'El ingeniero industrial es el arquitecto de la eficiencia. En un entorno de manufactura global donde los márgenes son ajustados y la competencia es intensa, las empresas dependen de ingenieros industriales para operar mejor y crecer.',
+    puntos: [
+      'Mexicali, capital de Baja California, concentra parques industriales con plantas aeroespaciales, automotrices y electrónicas que requieren ingenieros industriales.',
+      'Lean Manufacturing y control estadístico de procesos son metodologías que toda empresa de manufactura aplica.',
+      'La Industria 4.0 amplía el campo del industrial: robótica, IA y redes industriales ahora son parte de su trabajo.',
+      'La modalidad mixta en sábado permite a quienes ya trabajan en planta obtener su título de ingeniería sin dejar su empleo.',
+    ]
+  },
+  plan: {
+    duracion: '9 cuatrimestres', modalidad: 'Mixta', periodo: 'Cuatrimestral',
+    cuatrimestres: [
+      { num: '1er Cuatrimestre', materias: ['Fundamentos de Álgebra', 'Introducción a la Ingeniería', 'Análisis de Sistemas Estáticos y Dinámicos', 'Estructuras de Sistemas Computarizados', 'Desarrollo de Dibujo Bidimensional'] },
+      { num: '2do Cuatrimestre', materias: ['Desarrollo Derivativo e Integrativo de Funciones', 'Seguridad e Higiene Industrial', 'Mecánica de Materiales', 'Análisis de Sistemas Computarizados', 'Diseño Tridimensional'] },
+      { num: '3er Cuatrimestre', materias: ['Análisis Numérico', 'Administración Industrial', 'Electricidad y Magnetismo', 'Programación Orientada a Objetos', 'Teoría y Práctica de Mediciones Físicas'] },
+      { num: '4to Cuatrimestre', materias: ['Máquinas y Mecanismos', 'Sistemas Flexibles de Manufactura', 'Instrumentación Industrial', 'Análisis de Circuitos Eléctricos', 'Control Estadístico de Procesos'] },
+      { num: '5to Cuatrimestre', materias: ['Integración y Aplicación de Servomecanismos', 'Análisis de Sistemas de Control', 'Sistemas Neumáticos y Oleohidráulicos', 'Operación de Sistemas Electrónicos', 'Estudio de Ergonomía'] },
+      { num: '6to Cuatrimestre', materias: ['Estudio del Trabajo', 'Investigación de Operaciones', 'Motores Eléctricos', 'Fundamentos de Robótica', 'Sensores y Transductores'] },
+      { num: '7mo Cuatrimestre', materias: ['Gestión del Mantenimiento', 'Gestión de la Producción', 'Psicología Industrial', 'Microcontroladores', 'Controladores Lógicos Programables'] },
+      { num: '8vo Cuatrimestre', materias: ['Ingeniería Económica', 'Fundamentos de Mercadotecnia', 'Redes Industriales', 'Energía Alternativa y Renovable', 'Proyectos de Automatización y Control'] },
+      { num: '9no Cuatrimestre', materias: ['Formulación y Evaluación de Proyectos', 'Ética y Profesionalismo', 'Inteligencia Artificial', 'Desarrollo de Emprendedores', 'Seminario de Tesis'] },
+    ],
+  },
+  perfilIngreso: [
+    'Bachillerato concluido con formación en matemáticas y ciencias exactas',
+    'Capacidad analítica y pensamiento sistémico',
+    'Interés en la optimización de procesos y la eficiencia operacional',
+    'Disciplina para combinar las sesiones de los sábados con el estudio independiente',
+    'Orientación a resultados y mejora continua',
+  ],
+  perfilEgreso: [
+    'Diseñar y optimizar procesos productivos con control estadístico y estudio del trabajo',
+    'Gestionar la producción y planear operaciones industriales',
+    'Implementar sistemas de mantenimiento y gestión de planta',
+    'Evaluar proyectos de inversión con criterios de ingeniería económica',
+    'Aplicar fundamentos de robótica e inteligencia artificial en procesos industriales',
+    'Formular y evaluar proyectos de automatización y mejora continua',
+  ],
+  campoLaboral: [
+    { sector: 'Manufactura y maquiladora', desc: 'Ingeniero de procesos, producción y calidad en las plantas industriales de Mexicali.' },
+    { sector: 'Industria aeroespacial y automotriz', desc: 'Control estadístico, mejora continua y gestión de la producción en sectores de alta exigencia.' },
+    { sector: 'Logística y operaciones', desc: 'Gestión de producción, mantenimiento y operaciones industriales.' },
+    { sector: 'Proyectos de automatización', desc: 'Implementación de proyectos de automatización y control en plantas de producción.' },
+    { sector: 'Formulación de proyectos', desc: 'Evaluación y formulación de proyectos de inversión industrial y de infraestructura.' },
+    { sector: 'Emprendimiento', desc: 'Desarrollo de proyectos propios y emprendimientos en el sector industrial y tecnológico.' },
+  ],
+  porQueCIES: [
+    { title: 'Estudia sin dejar de trabajar', desc: 'Modalidad mixta con clases los sábados de 8:00 a 19:00 horas en el Campus Mexicali.' },
+    { title: 'Mismo plan que Tijuana', desc: 'El plan oficial de 9 cuatrimestres que CIES imparte en su Campus Tijuana, ahora en Mexicali.' },
+    { title: 'Control estadístico de procesos', desc: 'Materia específica de control estadístico desde el 4to cuatrimestre del plan oficial.' },
+    { title: 'Robótica e IA en el plan', desc: 'Fundamentos de robótica en el 6to e inteligencia artificial en el 9no cuatrimestre.' },
+    { title: 'Gestión del mantenimiento', desc: 'Materia formal de gestión del mantenimiento industrial en el 7mo cuatrimestre.' },
+    { title: 'RVOE oficial vigente', desc: 'Programa con Reconocimiento de Validez Oficial de Estudios RVOE-BC-L034-M1/26.' },
+  ],
+};
+const FAQ_INDUSTRIAL = [
+  { q: "¿Universidad CIES ofrece Ingeniería Industrial en Mexicali?", a: "Sí. Universidad CIES imparte la Ingeniería Industrial en su Campus Mexicali, ubicado en Calle Roberto Montenegro 26, C.P. 21379, Mexicali, Baja California. El programa cuenta con RVOE-BC-L034-M1/26." },
+  { q: "¿Qué horario y modalidad tiene la Ingeniería Industrial de CIES en Mexicali?", a: "La Ingeniería Industrial de Universidad CIES en Mexicali es de modalidad mixta, con clases los sábados de 8:00 a 19:00 horas. Este horario permite estudiar la carrera sin dejar de trabajar entre semana." },
+  { q: "¿Cuánto dura la Ingeniería Industrial en CIES Mexicali?", a: "La Ingeniería Industrial de Universidad CIES en Mexicali dura 9 cuatrimestres. El plan de estudios es el mismo que se imparte en el Campus Tijuana e incluye control estadístico de procesos, gestión de la producción, robótica e inteligencia artificial." },
+  { q: "¿La Ingeniería Industrial de CIES Mexicali tiene validez oficial?", a: "Sí. La Ingeniería Industrial que Universidad CIES imparte en el Campus Mexicali tiene Reconocimiento de Validez Oficial de Estudios con clave RVOE-BC-L034-M1/26, emitido por la Secretaría de Educación de Baja California en noviembre de 2026." },
+  { q: "¿Cómo pido informes de la Ingeniería Industrial en Mexicali?", a: "Puedes pedir informes de la Ingeniería Industrial del Campus Mexicali de Universidad CIES por WhatsApp al 664 490 1395, por teléfono al (686) 844-7575 o al correo contacto@universidadcies.mx." }
+];
+const fqS = {
+  sec: { background:'#F5F5F5', padding:'64px 0 72px', borderTop:'1px solid #E8E8E8' },
+  inner: { maxWidth:820, margin:'0 auto', padding:'0 24px' },
+  head: { textAlign:'center', marginBottom:40 },
+  eyebrow: { fontFamily:"'Figtree',sans-serif", fontSize:11, fontWeight:700, letterSpacing:'0.1em', textTransform:'uppercase', color:'#C23535', marginBottom:10 },
+  title: { fontFamily:"'Varsity Impact',serif", fontSize:'clamp(28px,4vw,40px)', fontWeight:700, color:'#1A1A1A' },
+  item: { background:'#fff', borderRadius:8, padding:'22px 24px', marginBottom:14, boxShadow:'0 1px 4px rgba(0,0,0,0.05)' },
+  q: { fontFamily:"'Figtree',sans-serif", fontSize:16, fontWeight:700, color:'#1A1A1A', marginBottom:8 },
+  a: { fontFamily:"'Figtree',sans-serif", fontSize:15, color:'#5A5A5A', lineHeight:1.65 },
+};
+const FaqIndustrial = () => (
+  <section style={fqS.sec} id="faq">
+    <div style={fqS.inner}>
+      <div style={fqS.head}>
+        <div style={fqS.eyebrow}>Preguntas frecuentes</div>
+        <h2 style={fqS.title}>Ingeniería Industrial en Mexicali</h2>
+      </div>
+      {FAQ_INDUSTRIAL.map((f, i) => (
+        <div key={i} style={fqS.item}>
+          <h3 style={fqS.q}>{f.q}</h3>
+          <p style={fqS.a}>{f.a}</p>
+        </div>
+      ))}
+    </div>
+  </section>
+);
+ReactDOM.createRoot(document.getElementById('root')).render(
+  <div>
+    <Nav currentPage="campus-mexicali" onNavigate={navigate} />
+    <ProgramPage program={MEXICALI_INDUSTRIAL} onNavigate={navigate} />
+    <FaqIndustrial />
+    <SiteFooter onNavigate={navigate} />
+    <WhatsAppFAB />
+    <BecaBanner />
+  </div>
+);
+</script>
+</body>
+</html>
