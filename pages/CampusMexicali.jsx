@@ -57,7 +57,7 @@ const CMStats = () => {
 // ── Niveles educativos (4 tarjetas → subpáginas) ────────
 const CMNiveles = () => {
   const niveles = [
-    { nivel: 'Ingenierías', desc: 'Ingenierías para la Industria 4.0 y la economía tecnológica de la frontera. Abrimos con Ingeniería en Inteligencia Artificial.', tags: ['Industria 4.0', 'Inteligencia Artificial'], color: '#0F3A6B', page: 'cm-ingenierias' },
+    { nivel: 'Ingenierías', desc: 'Ingenierías para la Industria 4.0 y la economía tecnológica de la frontera: Inteligencia Artificial e Ingeniería Industrial sabatina.', tags: ['Inteligencia Artificial', 'Ing. Industrial', 'Sábados'], color: '#0F3A6B', page: 'cm-ingenierias' },
     { nivel: 'Preparatoria', desc: 'Bachillerato con validez oficial ante la SEP, base sólida para continuar con estudios superiores en CIES.', tags: ['Validez SEP', 'Bachillerato'], color: '#2B4DA8', page: 'cm-preparatoria' },
   ];
   return (
@@ -186,7 +186,7 @@ const CMMapa = () => (
 // ── Preguntas frecuentes (AIEO / FAQ) ───────────────────
 const CM_FAQ = [
   { q: '¿Dónde está el Campus Mexicali de Universidad CIES?', a: 'El Campus Mexicali se ubica en ' + CM_INFO.addressLine + ', ' + CM_INFO.addressCity + '.' },
-  { q: '¿Qué programas ofrece CIES en Mexicali?', a: 'Universidad CIES ofrece licenciaturas, ingenierías, maestrías y preparatoria con RVOE ante la SEP. La oferta del Campus Mexicali se habilita de forma progresiva por nivel, comenzando con Ingeniería en Inteligencia Artificial.' },
+  { q: '¿Qué programas ofrece CIES en Mexicali?', a: 'Universidad CIES ofrece licenciaturas, ingenierías, maestrías y preparatoria con RVOE ante la SEP. En el Campus Mexicali se imparten Ingeniería en Inteligencia Artificial, Ingeniería Industrial en modalidad mixta los sábados y Preparatoria, y la oferta se amplía de forma progresiva.' },
   { q: '¿Los programas del Campus Mexicali tienen RVOE oficial?', a: 'Sí. Todos los programas de Universidad CIES cuentan con Reconocimiento de Validez Oficial de Estudios (RVOE) ante la Secretaría de Educación Pública.' },
   { q: '¿Cómo solicito informes del Campus Mexicali?', a: 'Puedes comunicarte por teléfono o WhatsApp al ' + CM_INFO.phoneDisplay + ' o al correo ' + CM_INFO.email + '.' },
 ];
